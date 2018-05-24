@@ -1,5 +1,5 @@
 ```
-API 網址： https://www.thef2e.com/api/{router 功能路由}
+API 網址： https://www.thef2e.com/api/{router功能路由}
 ```
 
 ## API 列表
