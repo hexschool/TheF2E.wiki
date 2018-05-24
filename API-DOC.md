@@ -1,5 +1,6 @@
-
+```
 API 網址： https://www.thef2e.com/api/{router}
+```
 
 ## API 列表
 1.[報名驗證](#報名驗證)
