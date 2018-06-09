@@ -45,6 +45,14 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
   }
 ```
 ## 個人闖關記錄查詢
+### 欄位介紹
+* mail：報名郵件
+* stage：關卡
+* tag：技能標籤
+* timeStamp：投稿時間戳記
+* url：投稿作品網址
+
+
 ```
 [API]: /stageCheck
 [方法]: post
