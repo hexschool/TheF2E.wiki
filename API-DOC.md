@@ -5,7 +5,7 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
 ## API 列表
 1. [報名驗證](#報名驗證)
 2. [報名人數](#報名人數)
-
+3. [個人闖關記錄查詢](#個人闖關記錄查詢)
 
 ## 報名驗證
 ```
@@ -43,4 +43,36 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
     "success": true,
     "total": 899
   }
+```
+## 個人闖關記錄查詢
+```
+[API]: /stageCheck
+[方法]: post
+[參數]:
+  {
+    "email": "hexschool@test.com"
+  }
+[成功回應]
+  [
+    {
+        "mail": "hexschool@gmail.com",
+        "stage": 1,
+        "tag": "UI, CSS  web layout, CSS Flexbox",
+        "timeStamp": 1526566114000,
+        "url": "https://www.google.com.tw"
+    },
+    {
+        "mail": "hexschool@gmail.com",
+        "stage": 2,
+        "tag": "UI, CSS  web layout, CSS Flexbox",
+        "timeStamp": 1526566114000,
+        "url": "https://www.yahoo.com.tw"
+    },
+]
+[失敗回應]: 參數錯誤
+  {
+    "success": false,
+    message: 'email 參數未提供'
+  }
+
 ```
