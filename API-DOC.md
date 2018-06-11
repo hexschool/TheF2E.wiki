@@ -6,6 +6,8 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
 1. [報名驗證](#報名驗證)
 2. [報名人數](#報名人數)
 3. [個人闖關記錄查詢](#個人闖關記錄查詢)
+4. [標籤列表](#標籤列表)
+5. [作品列表](#作品列表)
 
 ## 報名驗證
 ```
@@ -83,4 +85,42 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
     message: 'email 參數未提供'
   }
 
+```
+
+## 標籤列表
+```
+[API]: /tagList
+[方法]: get
+[成功回應]
+  [
+    "html preprocessor",
+    "ES6",
+    "JavaScript API",
+    "AJAX",
+    "JavaScript Design Pattern",
+    ...
+  ]
+```
+## 作品列表
+API 範例：/codeList?stage=`1`&tag=`Vue`
+
+### 欄位介紹
+* stage：關卡
+* tag：標籤
+### 備註
+* 預設 100 筆
+* 未填參數則抓最新投稿列表
+```
+[API]: /codeList
+[方法]: get
+[成功回應]
+  [
+    {
+        "tag": "CSS Flexbox, ES6, Vue",
+        "timeStamp": 1528712062000,
+        "url": "https://codepen.io/HydraSu/pen/oybVPN",
+        "stage": 1
+    },
+    ...
+  ] 
 ```
