@@ -102,7 +102,7 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
   ]
 ```
 ## 作品列表
-API 範例：/codeList?`stage`=1&`tag`=Vue
+API 範例：/codeList?`stage=1&tag=Vue`
 
 ### 欄位介紹
 * stage：關卡
