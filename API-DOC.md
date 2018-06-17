@@ -108,8 +108,7 @@ API 範例：/codeList?`stage=1&tag=Vue`
 * stage：關卡
 * tag：標籤
 ### 備註
-* 預設 100 筆
-* 未填參數則抓最新投稿列表
+* 未填參數則抓最新投稿列表前 100 筆
 ```
 [API]: /codeList
 [方法]: get
