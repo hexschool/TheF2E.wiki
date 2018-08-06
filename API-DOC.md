@@ -23,6 +23,7 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
     "message": "報名成功！",
     "nickName": "gonsakon",
     "timeStamp": 1527035405000
+    "Certificate":"獎狀網址"
   }
 [失敗回應]: 未報名成功
   {
