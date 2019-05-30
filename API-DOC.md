@@ -22,8 +22,8 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
     "success": true,
     "message": "報名成功！",
     "nickName": "gonsakon",
-    "timeStamp": 1527035405000
-    "Certificate":"獎狀網址"
+    "timeStamp": 1527035405000,
+    "Certificate": "獎狀網址"
   }
 [失敗回應]: 未報名成功
   {
@@ -33,7 +33,7 @@ API 網址： https://www.thef2e.com/api/{router功能路由}
 [失敗回應]: 參數錯誤
   {
     "success": false,
-    message: 'email 參數未提供'
+    "message": "email 參數未提供"
   }
 
 ```
